@@ -1,0 +1,574 @@
+{
+ "it": {
+  "home": [
+   "Cortona è un delizioso borgo di origine etrusca, incastonato come una gemma su di una collina che domina la Valdichiana, al confine tra la Toscana e l'Umbria, dagli squisiti quartieri medievali.",
+   "Polo turistico e culturale, è un ottimo posto per trascorrere vacanze rilassanti all'insegna dell'arte e della storia, circondati dalle antiche tradizioni del borgo collinare.",
+   "Cortona Charme ha sede a Cortona, in un palazzo medievale che nasce dall'unione tra antiche case e appartamenti di lusso nel cuore storico del paese, al centro della vita sociale e culturale, ma comunque immerso nella pace e nella tranquillità e con una spettacolare vista della Valdichiana.",
+   "Cortona Charme offre appartamenti di lusso che soddisferanno tutte le richieste degli ospiti: arredamenti sopraffini, suite eleganti, ampi terrazzi con splendida vista su Valdichiana e Lago Trasimeno.",
+   "Siamo inoltre orgogliosi di offrire ai nostri ospiti appartamenti con antichi affreschi restaurati, colonnati neoclassici che hanno ricevuto menzioni da grandi critici e artisti, anche questi ammobiliati in modo raffinato e ricercato."
+  ],
+  "palazzo": {
+   "intro": [
+    "Gli appartamenti di Cortona Charme si trovano all’interno di Palazzo Vagnucci (poi Vagnucci Petrella). Il palazzo occupa buona parte dell'isolato delimitato da Vicolo Vagnucci, Via Coppi, Vicolo Baldacchini e Via Nazionale, anticamente denominata Ruga Piana, sulla quale prospetta con l'ingresso principale. L'edificio si colloca nel tessuto urbano medievale (fine XII-XIII secolo). Lungo Ruga Piana avevano la loro dimora alcune delle famiglie più importanti di Cortona. Il palazzo in oggetto prende il nome dalla nobile famiglia cortonese dei Vagnucci (lo stemma - \"orso ritto incoronato che tiene con una zampa tre rose\" - è ancora apposto in facciata), qui residenti almeno dal XVI secolo e proprietari fino alla seconda metà del XIX secolo.",
+    "Proprio sul lato di via Coppi, sebbene in stato di degrado, si nota la parte originariamente destinata a fattoria, tipologia di casa diffusa nelle case patrizie cortonesi. Anche nel palazzo di città si vinificava l'uva e si imbottigliava il vino, si molinavano le olive e si conservava l'olio, si ammassavano parti del grano e s'immagazzinavano le grascie in genere necessarie al fabbisogno alimentare della famiglia per molti mesi.",
+    "Tra le particolarità costruttive, si segnala la presenza delle cosiddette grotte o bisciai, un sistema diffuso a Cortona per il drenaggio e la raccolta delle acque.",
+    "Palazzo Vagnucci è un edificio complesso, in predominanza sei-settecentesco ma frutto dell'accorpamento fortemente diacronico di più unità edilizie, con impianto che data al XIII-XIV secolo, plani-volumetricamente articolato, stante anche il dislivello esistente tra via Nazionale e via Coppi.",
+    "L'interno, per le molteplici trasformazioni, non rende evidente l'organizzazione unitaria; tuttavia spiccano le belle pitture (XVII-XVIII secolo) che ornano le volte e le pareti dei saloni al piano terra (su via Nazionale).",
+    "Secondo una tradizione, largamente ripresa da fonti bibliografiche, all'angolo fra via Coppi e Vicolo Vagnucci, si trovava alla metà del XII secolo, la casa della famiglia Coppi, dove avrebbe abitato il famoso frate Elia, architetto della chiesa di San Francesco e pianificatore della città."
+   ],
+   "storiaTitolo": "Storia del Palazzo",
+   "storia": [
+    "Palazzo Vagnucci (poi Vagnucci Petrella) occupa buona parte dell'isolato delimitato da Vicolo Vagnucci, Via Coppi, Vicolo Baldacchini e Via Nazionale (anticamente denominata Ruga Piana), sulla quale si trova l'ingresso principale.",
+    "L'edificio si colloca nel tessuto urbano medievale (XII-XIII secolo). Lungo Ruga Piana avevano la loro dimora alcune delle famiglie più importanti di Cortona (Alticozzi, Mancini, Venuti, Baldacchini-Tommasi etc..). Palazzo Vagnucci prende il nome dalla nobile famiglia cortonese dei Vagnucci, con lo stemma familiare -\"orso ritto incoronato che tiene con una zampa tre rose\"- ancora apposto sulla facciata del palazzo. La famiglia Vagnucci risiede nel palazzo almeno dal XVI secolo e ne è stata proprietaria fino alla seconda metà del XIX secolo.",
+    "Si tratta di un edificio complesso con elementi tipici sei-settecenteschi, frutto dell'accorpamento fortemente diacronico di più unità edilizie, con una volumetria e planimetria molto articolate a causa del dislivello esistente tra Via Nazionale e Via Coppi.",
+    "Il corpo principale, datato al XIII-XIV secolo, si affaccia su Via Nazionale con un prospetto unitario (tre piani con cornici marcadavanzale, sottogronda e finestre riquadrate in pietra) caratterizzato dall'avancorpo del portale d'ingresso con parametro in bugnato liscio, breve balcone e stemma sovrastante dovuto ad un parziale ridisegno della fine del '700 - primi dell'800. La parte retrostante, con aperture poste asimmetricamente, delimita da nord la corte (con accesso a Via Coppi). Intorno alla corte interna del palazzo sono disposti gli altri tre corpi di fabbrica che compongono l'edificio e che confermano, nella tessitura muraria, la messa in atto di varie e successive espansioni.",
+    "Proprio sul lato di Via Coppi, sebbene in stato di degrado, si nota la parte originariamente destinata a fattoria, elemento tipico delle case patrizie cortonesi; anche nel palazzo di città si vinificava l'uva e si imbottigliava il vino, si molinavano le olive e si conservava l'olio, si ammassava parte del grano e s'immagazzinavano le grascie in genere necessarie al fabbisogno alimentare delle famiglie per molti mesi.",
+    "Tra le particolarità costruttive, si segnala infine, nelle sostruzioni del palazzo le cosiddette grotte o bisciai, un sistema diffuso a Cortona per il drenaggio e la raccolta delle acque.",
+    "La roccia o masso sul quale è fondato l'edificio è lasciato scoperto in modo che l'acqua possa defluire liberamente per confluire in una limitrofa cisterna. All'interno si trovano stupende pitture (XVII-XVIII secolo) che ornano le volte e le pareti dei saloni di Palazzo Vagnucci.",
+    "Secondo una tradizione, largamente ripresa da fonti bibliografiche, all'angolo fra Via Coppi e Vicolo Vagnucci, si trovava, alla metà del XII secolo, la casa della famiglia Coppi; qui avrebbe abitato il famoso frate Elia, architetto della chiesa di San Francesco e pianificatore della città.",
+    "Secondo Girolamo Mancini, le pietre della muratura di tale casa-torre \"Sono lavorate come quelle del tempio di San Francesco (…) e le altre del Palazzo del Popolo in via Passerini. La costruzione risale alla metà del secolo XIII e può risalire più indietro\". Dalla casa-torre si possono vedere gli archi in conci di pietra, finestre assimilabili a feritoie e la cosiddetta \"porta del morto\" che sarebbe stata in realtà una specie di porta di servizio. Inoltre Mancini annota\" verso metà, il numero 6 (di Vicolo Vagnucci) comincia a delinearsi un palazzo che ancora conserva traccie di stile gotico, di cui le finestre richiuse, le porte danneggiate conservano ancora l'arco a sesto acuto, e un apparenza di nobiltà ormai decaduta\".",
+    "Ricerche catastali documentano con sicurezza nel 1524 la proprietà di alcuni componenti della famiglia Vagnucci nel terziere di San Vincenzo, nel sito dell'attuale palazzo.",
+    "Risultano almeno quattro unità abitative di cui: due con chiostro, una con chiostro e bottega. La residenza di questa famiglia cortonese è meglio confermata dal catasto del 1569.",
+    "Nel catasto del 1635, si individua con certezza una parte dell'attuale edificio nei beni di Candido del cavalier Francesco Vagnucci.",
+    "Nello stesso anno Candido acquista una casa confinante, il che fa ipotizzare anche una successiva ristrutturazione del palazzo di famiglia. E' lo stesso Candido ad ospitare, nel 1643, la Duchessa della Cornia, come è riportato in un diario.",
+    "Dopo le diverse successioni ed acquisizioni di proprietà limitrofe da parte di vari componenti della famiglia, a metà del XVIII secolo, Niccolò Vagnucci amplia ancora la proprietà con altri acquisti e probabilmente promuove un'altra ristrutturazione del palazzo. Sembrerebbe risalire a questi anni un'importante decorazione pittorica del salone a piano terra (oggi agenzia turistica), forse opera di un quadraturista di scuola turco romagnola, con cornici armonizzate sia nell'imposta delle volte che nelle porte. Coevi gli stucchi che abbelliscono i locali adiacenti nonché quelli che ospitano la banca e che incorniciano affreschi di epoca anteriore.",
+    "Nel 1777 eredita il figlio di Niccolò, Girolamo. Al gusto neoclassico di fine secolo sembrano ispirarsi i decori di alcuni ambienti, come quelli della cosiddetta \"sala delle colonne\" al primo piano, ampiamente citata in alcune descrizioni ottocentesche.",
+    "Una relazione fatta per la messa a punto di un catasto particellare del 1807 descrive la proprietà dei Vagnucci su Via Nazionale, dove si distingue una \"Casa con Cavalcavia\" di 20 stanze e una bottega ed un \"Palazzo di propria abitazione di stanze n.78 compresovi le stanze di Frate Elia Coppi, tre piazze scoperte, due pozzi, che uno con tomba d'acqua di condotto, un piccolo orto, loggia e terrazzo...\"",
+    "Si conformerebbe una ristrutturazione di fine '700, inizio '800, un intervento parziale, con la costruzione dell'ampia scala d'accesso al primo piano, a pozzo, dal soffitto decorato con motivi a cassettoni.",
+    "Sono probabilmente coeve le decorazioni del salone che si affaccia sul balcone, con grottesche e riquadri che raffigurano le gesta della famiglia Vagnucci, il cui stemma è dipinto al centro. Nella relazione di cui sopra, si parla anche di una cappella, della quale oggi non vi è più traccia.",
+    "Una lapide commemorativa apposta nel cortile ricorda la visita, nel 1809, della granduchessa di Toscana, Elisa Baiocchi che si era recata in Val di Chiana.",
+    "Nel 1790 Girolamo Vagnucci dona l'immobile ai quattro figli: Jacopo, Dionisio, Francesco e Pietro.",
+    "Nel 1858 la vedova di Pietro Vagnucci, Maria Bartolini, risulta intestataria dell'intero palazzo che, a titolo di successione, confluisce nel 1874 nelle proprietà della famiglia Bourbon di Petrella."
+   ]
+  },
+  "appartamenti": {
+   "terrazza": {
+    "testo": "Posizionato nella parte superiore del Palazzo, “La terrazza cortonese” deve il suo nome alla immensa terrazza di 44 mq che occupa un quarto della superficie dell’appartamento. Perfetta per le stagioni estive, è un piccolo angolo assolato nel cuore del centro storico, unica nel centro di Cortona. Un salotto accogliente e finemente arredato è riscaldato da un camino antico originale, ideale anche nelle stagioni fredde. La grande cucina spinge l’ospite a cimentarsi nella cucina italiana, grazie ai suoi ripiani in marmo e al focolare antico. Il reparto notte affaccia sulla Valdichiana. Le camere con travi a vista e parquet, regalano un senso di pace e serenità. Ciascun bagno è rivestito con materiali pregiati e di prima scelta. Uno studio, che all’occorrenza può diventare un posto letto aggiuntivo, sovrasta la zona notte e da, oltre allo spazio, un valore aggiunto all’appartamento.",
+    "servizi": [
+     "Wi–Fi gratuito",
+     "Aria condizionata anche nelle camere",
+     "Riscaldamento nei mesi invernali",
+     "Biancheria da letto e da bagno",
+     "Lavatrice e asciugatrice",
+     "Massaggi a richiesta",
+     "Cassaforte in camera",
+     "TV satellitare",
+     "Asciugacapelli",
+     "Box auto su richiesta",
+     "Chef privato",
+     "Cucina equipaggiata"
+    ]
+   },
+   "centrale": {
+    "testo": [
+     "Situato nel cuore di Cortona, Appartamento Centrale è la scelta ideale per chi vuole vivere appieno l'atmosfera unica di questo incantevole borgo. L'appartamento si trova a breve distanza dalle principali attrazioni, negozi e ristoranti, offrendo comfort e facile accesso a tutto ciò che Cortona ha da offrire.",
+     "L'ampio soggiorno è arredato con gusto e offre uno spazio caldo per rilassarsi dopo una giornata di esplorazione. La cucina moderna e completamente attrezzata consente agli ospiti di preparare i propri pasti e provare la cucina locale. La sala da pranzo è perfetta per condividere piacevoli momenti in compagnia.",
+     "Le camere da letto, con la loro atmosfera tranquilla, assicurano un riposo rigenerante. I bagni sono elegantemente arredati e dotati di tutti i comfort moderni.",
+     "Curato nei dettagli, l'“Appartamento Centrale” rappresenta una base accogliente e comoda per esplorare Cortona e le sue bellezze circostanti. Una zona relax con vista sul Lago Trasimeno e sulla Val di chiana da un lato e con vista sulla torre dell'orologio del comune di Cortona dall'altro, è posta sopra la zona notte e oltre allo spazio dona valore aggiunto all'appartamento."
+    ],
+    "servizi": [
+     "Wi–Fi gratuito",
+     "Aria condizionata anche nelle camere",
+     "Riscaldamento nei mesi invernali",
+     "Biancheria da letto e da bagno",
+     "Lavatrice e asciugatrice",
+     "Frigobar e bollitore",
+     "Massaggi a richiesta",
+     "Cassaforte in camera",
+     "TV satellitare",
+     "Asciugacapelli",
+     "Box auto su richiesta",
+     "Doccia con cabina"
+    ]
+   }
+  },
+  "servizi": {
+   "titolo": "Servizi su richiesta",
+   "voci": [
+    {
+     "nome": "Personal Chef",
+     "testo": "Cortona Charme, per meglio godere della vacanza cortonese, mette a disposizione su richiesta uno chef privato che cucinerà una cena o un pranzo, con prodotti e piatti tipici Toscani, per i nostri ospiti. Gli chef privati sono professionisti qualificati e discreti che metteranno a disposizione tutta la loro abilità culinaria per soddisfare al meglio tutti i vostri gusti e i vostri desideri."
+    },
+    {
+     "nome": "Prima Colazione",
+     "testo": "Cortona Charme, su richiesta, può fornire un servizio di prima colazione presso un locale convenzionato nella città di Cortona o direttamente presso la vostra suite, che vi permetterà di assaporare i sapori autentici di una colazione Toscana, con il caffè e le brioche, più tutto quello che troverete di vostro gusto o stuzzicherà il vostro appetito."
+    },
+    {
+     "nome": "Servizi di bellezza a domicilio",
+     "testo": "Cortona Charme può provvedere a fornirvi servizi di bellezza direttamente nel vostro appartamento: su richiesta sono disponibili servizi di massaggi, parrucchieri e molti altri. Se dovete prepararvi per un evento importante o una serata galante, potete farlo direttamente dal vostro appartamento di lusso, senza muovere un passo."
+    }
+   ]
+  },
+  "regole": {
+   "titolo": "Regolamento e prezzi",
+   "generali": [
+    "L'arrivo degli ospiti è previsto dopo le ore 16:00, in caso di imprevisti contattare i proprietari:",
+    "Giulia +39 320 7771889",
+    "La partenza degli ospiti è prevista entro le ore 10:00.",
+    "I moduli per la comunicazione dei dati anagrafici degli ospiti (obbligatorio in Italia per legge) saranno compilati ed inviati all'arrivo degli ospiti.",
+    "Non è permesso far pernottare altre persone, oltre quelle registrate, senza l'autorizzazione del proprietario.",
+    "La struttura non è attrezzata per ospitare persone disabili.",
+    "La cauzione versata all'arrivo verrà restituita alla partenza dopo il controllo dell'appartamento.",
+    "All’arrivo è opportuno mostrare il voucher inviato, in accordo tra ospite e proprietario."
+   ],
+   "comprendeT": "Il prezzo comprende",
+   "comprende": [
+    "Elettricità, acqua, gas",
+    "Connessione internet adsl wi-fi",
+    "Biancheria letto e bagno",
+    "Cambio biancheria settimanale"
+   ],
+   "noT": "Il prezzo non comprende",
+   "no": [
+    "Riscaldamento",
+    "Aria condizionata",
+    "Tassa di soggiorno: 2,50 euro a testa al giorno per i primi 4 giorni",
+    "Pulizia finale"
+   ],
+   "pagamentoT": "Modalità di pagamento",
+   "pagamento": [
+    "A conferma della prenotazione è richiesto il 30% del totale a garanzia della prenotazione da versare tramite bonifico bancario sul c/c intestato a:",
+    "Cortona Charme B&B di Magini Giulia",
+    "Banca Mediolanum",
+    "IBAN IT14N0306234210000001574881",
+    "BIC: MEDBITMM",
+    "Il saldo dovrà essere versato all'arrivo.",
+    "La prenotazione sarà considerata valida solo dal momento in cui risulterà l'effettivo accredito.",
+    "Deposito cauzionale euro 250,00 da versare all'arrivo."
+   ],
+   "annulloT": "Cancellation Policy",
+   "annullo": [
+    "In caso di annullamento della prenotazione:",
+    "Prenotazioni non rimborsabili con cambio data. Pero ogni prenotazione è previsto un unico cambio data almeno 3 giorni prima del check-in. Il prezzo del soggiorno deve essere uguale o superiore a quello originale. Le condizioni di prenotazione e la tipologia di alloggiano non cambiano."
+   ]
+  },
+  "arrivo": {
+   "titolo": "Come arrivare",
+   "intro": "Palazzo Vagnucci si trova nel centro di Cortona. Il Palazzo è collocato in Via Nazionale, strada dove potrete trovare i migliori ristoranti, bar, enoteche e negozi di Cortona.",
+   "auto": {
+    "nome": "In auto:",
+    "testi": [
+     "Per chi arriva in auto, sia da Nord che da Sud, deve uscire dall'autostrada del Sole (A1) al casello Valdichiana. Subito dopo l'uscita del casello prendere la superstrada E45 (raccordo Siena-Perugia) in direzione Perugia e uscire alla seconda uscita per Cortona (Cortona San Lorenzo). Da qui basterà seguire le indicazioni in modo da arrivare alla SS71 in località Camucia e proseguire per Cortona.",
+     "Per chi arriva da Perugia l'uscita consigliata è quella di Castiglion del Lago proseguendo poi sulla SS71 in direzione Terontola fino all'incrocio per Cortona."
+    ]
+   },
+   "treno": {
+    "nome": "In treno:",
+    "testi": [
+     "Linea ferroviaria Firenze/Roma, stazione di Terontola o Camucia-Cortona.",
+     "Linea ferroviaria Terontola-Perugia-Assisi-Terni, stazione di Terontola.",
+     "Arrivati alla stazione è semplice raggiungere Cortona con taxi o bus. Per orari e tariffe dei treni visitate il sito delle ferrovie dello stato: www.ferroviedellostato.it"
+    ]
+   },
+   "aereo": {
+    "nome": "In aereo:",
+    "testi": [
+     "Aeroporto internazionale di Firenze Peretola a circa 120km: www.aeroporto.firenze.it",
+     "Aeroporto internazionale di Perugia Sant'Egidio a circa 60km: www.airport.umbria.it",
+     "Aeroporto internazionale di Pisa a circa 220km: www.pisa-airport.com",
+     "Aeroporto internazionale di Roma Fiumicino a circa 230km: www.Adr.it"
+    ]
+   },
+   "gps": {
+    "nome": "Coordinate GPS:",
+    "testi": [
+     "Piazza Garibaldi: 43.274064, 11.987968",
+     "Parcheggio Spirito Santo: 43.273361, 11.986356"
+    ]
+   }
+  },
+  "eventi": {
+   "titolo": "Cortona e i suoi eventi",
+   "intro": [
+    "Cortona è un centro storico e culturale con pochi rivali in Toscana. Città collinare, domina la Val di Chiana e si trova al centro di una zona di grande valore turistico e culturale: si raggiungono in pochi minuti città come Arezzo, Firenze, Siena, Montepulciano, ma anche Perugia e Assisi.",
+    "Con così grandi possibilità, Cortona non poteva che crescere, e infatti durante l'anno vi si tengono numerosi eventi culturali, alcuni anche di importanza internazionale: qui ve ne elenchiamo solo alcuni."
+   ],
+   "voci": [
+    {
+     "nome": "Cortonantiquaria",
+     "testo": "grande fiera dell'antiquariato che si tiene dentro l'affascinante Palazzo Vagnotti (dalla ultima settimana di agosto alla prima di settembre) arrivata alla 52esima edizione. È la mostra antiquaria più antica, un evento di grande valore per il mercato antiquario italiano; è uno tra gli appuntamenti più prestigiosi in Italia."
+    },
+    {
+     "nome": "MAEC",
+     "testo": "Museo dell'Accademia Etrusca e della Città di Cortona"
+    },
+    {
+     "nome": "Teatro Signorelli",
+     "testo": "Ubicato nel cuore di Cortona,progettato da Carlo Grotteschi nel 1854 è sede ormai da oltre un secolo e mezzo di importanti manifestazioni culturali e teatrali."
+    },
+    {
+     "nome": "Cortona Mix Festival",
+     "testo": "Il Cortona MiX Festival è un evento culturale che punta alla fusione tra le arti. Inaugurato nel 2012 il festival si svolge in piena estate tra la fine di luglio e l'inizio di agosto nelle piazze, nei teatri e negli altri scenari offerti da Cortona."
+    },
+    {
+     "nome": "Cortona on the Move",
+     "testo": "Festival Internazionale di Fotografia in Viaggio, si svolge a Cortona dal 2011. L'evento è organizzato da luglio a settembre."
+    }
+   ]
+  },
+  "dintorni": {
+   "titolo": "Le Meraviglie del Territorio",
+   "intro": [
+    "Cortona con il suo patrimonio artistico e con il suo emozionante panorama si trova nei pressi di importanti città come Firenze, Arezzo, Siena, Perugia, Montepulciano, Pienza, Montalcino, Assisi.",
+    "Come lo era per gli etruschi, Cortona tutt'oggi si trova in una posizione strategica che permette con brevi spostamenti di raggiungere importantissimi centri artistici."
+   ],
+   "luoghi": [
+    {
+     "nome": "Firenze",
+     "km": 120,
+     "testi": [
+      "Considerata il luogo d'origine del Rinascimento ed universalmente riconosciuta come una delle culle dell'arte e dell'architettura, nonché rinomata come una delle più belle città del mondo grazie ai suoi numerosi monumenti e musei tra cui il Duomo, Santa Croce, gli Uffizi, Ponte Vecchio, Piazza della Signoria e Palazzo Pitti."
+     ]
+    },
+    {
+     "nome": "Arezzo",
+     "km": 30,
+     "testi": [
+      "Arezzo è ubicata nel sud-est della Toscana ed è al centro di 4 bellissime vallate: la Valtiberina, il Casentino, il Valdarno e la Valdichiana. L'itinerario artistico della città ha elementi di altissimo valore: la Chiesa romanica di San Maria della Pieve(XII-XIII secolo), Piazza Grande. Il Crocifisso di Cimabue (XIII secolo) nella chiesa di San Domenico; il cielo di affreschi raffiguranti la Leggenda della Croce di Piero della Francesca (XV secolo) nella Basilica di San Francesco."
+     ]
+    },
+    {
+     "nome": "Montepulciano",
+     "km": 35,
+     "testi": [
+      "Montepulciano è conosciuto principalmente per l'imponenza dei suoi palazzi rinascimentali, per l'elegante bellezza delle sue chiese e per il \"vino Nobile di Montepulciano DOCG\". Il centro urbano si sviluppa lungo un corso che sale lungo la collina raggiungendo la piazza centrale, Piazza Grande, che si trova alla sua sommità."
+     ]
+    },
+    {
+     "nome": "Pienza",
+     "km": 45,
+     "testi": [
+      "Pienza, piccola città del senese, è un esempio raro di urbanistica rinascimentale portata a compimento. È probabilmente il centro più rinomato e di maggiore importanza artistica di tutta la Val d'Orcia. Il centro storico è stato dichiarato dall'Unesco patrimonio dell'umanità nel 1996. Gran parte del rilevante patrimonio storico-artistico di Pienza si concentra nella suggestiva piazza dedicata al pontefice Pio II. I suoi progetti, affidati a Bernardo Rossellino, vennero completati solo parzialmente, ma restano tutt'oggi uno degli esempi più significanti di progettazione urbanistica razionale del Rinascimento italiano.",
+      "Pienza è conosciuta inoltre per il pecorino di Pienza, l'unico stagionato, come da tradizione, in barrique di legno di rovere per almeno 90 giorni."
+     ]
+    },
+    {
+     "nome": "Montalcino",
+     "km": 65,
+     "testi": [
+      "Montalcino di antica origine etrusca, circondato da boschi e vigneti offre i suoi famosi prodotti tipici come vino e miele. Montalcino è situato al centro di una delle più importanti coltivazioni di uva. Il territorio, infatti, è celebrato per la presenza di vigneti di San Giovese dai quali si ottiene il famoso Brunello di Montalcino e che vengono utilizzati inoltre per la produzione di due altri vini DOC: il rosso di Montalcino e il Sant'Antimo."
+     ]
+    },
+    {
+     "nome": "Siena",
+     "km": 70,
+     "testi": [
+      "La città è universalmente conosciuta per il suo ingente patrimonio storico, artistico, paesaggistico e per la sua sostanziale unità stilistica dell'arredo medievale, nonché per il celebre Palio. Il Palio di Siena è una competizione fra le contrade di Siena nella forma di una giostra equestre di origine medievale. La \"carriera\" come viene tradizionalmente chiamata la corsa si svolge normalmente due volte l'anno: il 2 luglio si corre il palio in onore della Madonna di Provenzano, e il 16 agosto quello in onore della Madonna Assunta. Per tali meriti, nel 1995, il suo centro storico è stato insignito dall'Unesco del titolo di Patrimonio dell'Umanità.",
+      "Nella città ha sede la Banca Monte dei Paschi di Siena, fondata nel 1472 e dunque la più antica banca in attività nonché la più longeva al mondo."
+     ]
+    },
+    {
+     "nome": "Castiglione del lago – Lago Trasimeno",
+     "km": 18,
+     "testi": [
+      "Castiglione del Lago sorge su un promontorio situato sulla riva occidentale del Lago Trasimeno. Castiglione del Lago sorge su un colle che in epoca antica costituiva la quarta isola del Lago Trasimeno (le tre isole ancora esistenti sono la Maggiore, la Minore e la Polvese) prima dell'abbassamento del livello delle acque con la conseguente creazione di una pianura di tipo alluvionale."
+     ]
+    },
+    {
+     "nome": "Perugia",
+     "km": 50,
+     "testi": [
+      "Città d'arte, ricca di storia e monumenti, fondata dagli etruschi, è polo culturale della regione Umbria, meta turistica e sede universitaria.",
+      "Perugia è il tipico esempio di un paese medievale con molti monumenti come le mura etrusche, Piazza IV novembre che si trova al centro della città e la Fontana Maggiore datata XIII secolo e costruita da Giovanni e Nicola Pisano.",
+      "Umbria Jazz è la più importante rassegna di Jazz in Italia e una delle più importanti al mondo. Il festival si tiene nel mese di luglio dal 1973 a Perugia.",
+      "Eurochocolate è la kermesse europea del cioccolato che si svolge in ottobre dal 1973 nella città di Perugia."
+     ]
+    },
+    {
+     "nome": "Assisi",
+     "km": 70,
+     "testi": [
+      "È conosciuta per essere la città in cui nacquero, vissero e morirono San Francesco, patrono d'Italia e Santa Chiara. Assisi sorge sulle pendici occidentali del Monte Subasio da dove domina una pianura fertilissima al centro della quale si staglia la mole della Basilica di Santa Maria degli Angeli.",
+      "Assisi è la città della Pace e dell'incontro ecumenico delle religioni del mondo.",
+      "Assisi, con il suo intatto aspetto medievale colorato dal bianco e dal rosa della sua tipica pietra, vive e fa vivere a tutti l'intensità della spiritualità francescana e dei grandi santi che hanno benedetto la sua terra."
+     ]
+    }
+   ]
+  }
+ },
+ "en": {
+  "home": [
+   "Cortona is a delightful town of Etruscan origin, set like a jewel on a hill which dominates the Valdichiana, on the border between Tuscany and Umbria, from exquisite medieval quarters. A touristic and cultural hub, it is a great place to spend a relaxing holiday, full of art and history and surrounded by the ancient traditions of the hilltop town.",
+   "Cortona Charme is located in Cortona, in a medieval building which was born from the union between ancient houses and luxury apartments in the historical heart of the town, at the centre of social and cultural life, but immersed however in peace and tranquility, with a spectacular view of the Valdichiana.",
+   "Cortona Charme offers luxury apartments to satisfy the needs of all guests: superfine furnishings, elegant suites, spacious terraces with splendid views of the Valdichiana and Lake Trasimeno. We are also very proud to offer our guests apartments with restored ancient frescoes, neoclassical colonnades which have been mentioned by great artists and critics, and furnished in a refined and sought after manner."
+  ],
+  "palazzo": {
+   "intro": [
+    "Palazzo Vagnucci (then Vagnucci Petrella) occupies most of the block which has boundaries on Vicolo Vagnucci, Via Coppi, Vicolo Baldacchini and Via Nazionale, where the main entrance is, and in ancient times named Ruga Piana. The building falls within the period of urban medieval (late XII – XIII Century). Some of the most important families of Cortona had their homes along Ruga Piana. The building in question is named after a noble family of Cortona, Vagnucci, (the coat of arms - “a crowned bear holding three roses with a paw” - still affixed to the facade), resident here at least from the XVI Century, and owners until the second half of the XIX Century.",
+    "Right on the side of Via Coppi, though in a state of decay, you notice the part originally intended for animals, the common type of patrician house of Cortona. Even in town buildings grapes were vinified and wine was bottled, olives were milled and olive oil was stored, part of the grain was massed and part was stored, which was generally necessary for the food needs of the family for many months.",
+    "Among the constructive peculiarities there are signs of the presence of so-called caves or bisciai, a system used widely in Cortona for the drainage and collection of water.",
+    "Palazzo Vagnucci is a complex building, predominantly 17th – 18th Century, but the result of the strong diachronic merging of more housing units, with systems which date back to the XIII – XIV Centuries, poly-volumetrically articulated, given also the difference in levels existing between Via Nazionale and Via Coppi.",
+    "Internally the multiple transformations do not make evident the unified organisation; however, the beautiful paintings stand out (XVII- XVIII Century) which adorn the vaults and walls of the halls on the ground floor (Via Nazionale).",
+    "According to one tradition, taken largely from literature sources, on the corner between Vicolo Coppi and Vicolo Vagnucci, in the mid XII Century you could find the house of the Coppi family, where the famous friar Elia lived, town planner and architect of the Church of San Francesco."
+   ],
+   "storiaTitolo": "History of Palazzo Vagnucci Petrella",
+   "storia": [
+    "Palazzo Vagnucci (then Vagnucci Petrella) occupies a large part of the block bounded by Vicolo Vagnucci, Via Coppi, Vicolo Baldacchini and Via Nazionale (in ancient times named Ruga Piana), on which you find the main entrance.",
+    "The building is urban medieval period (XII-XIII Century). Some of the most important families of Cortona (Alticozzi, Mancini, Venuti, Baldacchini-Tommasi. Etc.) had their homes along Ruga Piana. Palazzo Vagnucci takes its name from the noble Cortona family of Vagnucci, with the family coat of arms - “a crowned bear standing and holding three roses with a paw” - still fixed to a facade. The Vagnucci family resided in the building from at least the XVI Century, and were owners until the second half of the XIX Century.",
+    "It is a complex building with typical VI – VII Century elements, the result of merging more strongly diachronic housing units, with a very articulate volume and plan, because of the differing levels existing between Via Nazionale and Via Coppi.",
+    "The main body of the building, dating from the XIII – XIV Centuries, overlooks Via Nazionale, with a unitary design (three floors with marcadavanzale frames, eaves and square windows in stone) characterized by the entrance doors with smooth ashlar framework, short balconies and coat of arms above, due to the partial redesign at the end of the 700's to the beginning of the 800's. The rear, with openings placed asymmetrically, delimits the courtyard from the north (with access to Via Coppi). The other three bodies of the building are around the enclosed courtyard which make up the structure, and which confirm, by the texture of the walls, various and successive extensions.",
+    "Right on the side of Via Coppi, though in a state of decay, you notice the part originally intended for animals, a typical element of Cortona patrician houses. Even in town buildings grapes were vinified and wine was bottled, olives were milled and olive oil was stored, part of the grain was massed and part was stored, which was generally necessary for the food needs of the family for many months.",
+    "Among the constructive peculiarities, we note lastly, in the substructures of the building, the so-called caves or bisciai, a system used widely in Cortona for the drainage and collection of water.",
+    "The rock or boulder on which the building is founded is left uncovered, so that water can flow freely and merge into a neighbouring tank. Internally, wonderful paintings are found (XVII – XVIII Century), which adorn the vaults and walls of Palazzo Vagnucci's rooms.",
+    "According to one tradition, taken largely from bibliographical sources, on the corner between Vicolo Coppi and Vicolo Vagnucci, in the mid XII Century, you could find the house of the Coppi family; here lived the famous friar Elia, architect of the Church of San Francesco and Town Planner.",
+    "As reported by Girolamo Mancini, the stones of the tower-house walls “are worked like those of the temple of San Francesco and the others as Palazzo del Popolo in Via Passerini. The building dates back to the mid XIII Century, and could go back even further”. From the tower-house you can see the arches in ashlar stone, windows similar to vents, and the so-called “door of the dead” which in reality was a sort of service door. In addition, Mancini notes “about halfway, number 6, (of Vicolo Vagnucci) a building starts to take shape which still maintains traces of the Gothic style, with closed windows and damaged doors which still retain the pointed arch, and an appearance of nobility now struck down.\"",
+    "In 1524 registry searches document with certainty the properties of some members of the Vagnucci family, in the terziere of San Vincenzo, on the actual site of the building.",
+    "There are at least four housing units of which: two with cloisters and one with cloister and workshop. The residency of this Cortona family is better confirmed by the Land Registry of 1569.",
+    "In the Land Registry of 1635, a part of the current building was identified with certainty as being part of the assets of the cavalier Francesco Candido Vagnucci.",
+    "In the same year Candido purchases an adjoining house, which also suggests a subsequent restructuring of the family building. It is the same Candido who hosts the Duchess of Cornia in 1643, as recorded in a diary.",
+    "After several successions and acquisitions of neighboring properties by various members of the family, in the mid XVIII Century, Niccolò Vagnucci expands the property even more with other purchases, probably promoting another renovation of the building. An important pictorial decoration in the hall on the ground floor (now a tourist agency) seems to date back to these years, perhaps the work of a school quadraturist of Turkey Romagna, harmonized with frames, both in the taxes of the time, and in the doors. Coeval is the plaster which adorns the adjacent rooms, as well as those hosting the bank, and which frame frescoes from a previous age.",
+    "In 1777 the son of Nicholas, Jerome, inherits his estate. The neoclassical style of the turn of the century seems to inspire the decoration of some of the environments, such as those of the so-called “room of the columns” on the first floor, widely cited in some descriptions of the nineteenth-century.",
+    "A report made for the development of a cadastrel parcel in 1807 describes the properties of Vagnucci on Via Nazionale, where stands a “House with Overpass” of 20 rooms and a workshop, and a “building of their own home of 78 rooms, including the rooms of Friar Elia Coppi, three open air squares, two wells, one with a piped water deposit, a small vegetable garden, loggia and terrace…”",
+    "A restructuring at the end of the 1700's, early 1800's would conform a partial intervention, with the construction of a wide staircase to the first floor, with panelled ceiling decorated with motifs.",
+    "The decorations of the living room which overlooks the balcony, with grotesque and panels depicting the exploits of the Vagnucci family are probably coeval, with the painted coat of arms in the centre. In the above report, it also mentions a chapel, of which there is no trace today.",
+    "A memorial plaque affixed in the courtyard commemorates the visit in 1809 of the Grand Duchess of Tuscany, Elisa Baiocchi, who had come to the Valdichiana.",
+    "In 1790 Girolamo Vagnucci donates the property to her four sons: Jacopo, Dionisio, Francesco and Pietro.",
+    "In 1858 the widow of Peter Vagnucci, Maria Bartolini, results as the registered holder of the whole building, by way of inheritance, which in 1874 joins the properties of the Bourbon di Petrella family."
+   ]
+  },
+  "appartamenti": {
+   "terrazza": {
+    "testo": "Positioned at the top of the building, “La Terrazza Cortonese” owes its name to the immense terrace of 44 square metres, which occupies a quarter of the size of the apartment. Perfect for the Summer seasons, and a small sunny corner in the heart of the historical centre, unique in the centre of Cortona. A welcoming and tastefully furnished lounge, heated by an original antique fireplace, also ideal for the colder seasons. The large kitchen leads guests to try their hand at Italian cooking, thanks to its marble worktops and antique hearth. The bedrooms overlook the Valdichiana. The rooms, with exposed beams and parquet flooring, give a sense of peace and serenity. Each bathroom is finished using the finest top quality materials. A study, which if needed can provide an additional bed, is above the sleeping area and in addition to the space gives added value to the apartment.",
+    "servizi": [
+     "Free Wi–Fi in every apartment",
+     "Air conditioner also in the bedrooms",
+     "Heating during winter",
+     "Towels and bed linen",
+     "Washing machine and dryer",
+     "Massages on request",
+     "Safe in room",
+     "Satellite TV",
+     "Hair dryer",
+     "Garage on request",
+     "Chef at home",
+     "Kitchen and tools"
+    ]
+   },
+   "centrale": {
+    "testo": [
+     "Located in the heart of Cortona, the \"Central Apartment\" is the ideal choice for those who want to fully experience the unique atmosphere of this enchanting village. The apartment is located a short distance from the main attractions, shops and restaurants, offering comfort and easy access to all that Cortona has to offer.",
+     "The large living room is tastefully decorated and offers a warm space to relax after a day of exploring. The modern and fully equipped kitchen allows guests to prepare their own meals and try local cuisine. The dining room is perfect for sharing pleasant moments in company.",
+     "The bedrooms, with their peaceful atmosphere, ensure a regenerating rest. The bathrooms are elegantly furnished and equipped with all modern comforts.",
+     "With attention to detail, the \"Central Apartment\" represents a welcoming and comfortable base for exploring Cortona and its surrounding beauties. A relaxation area with a view of Lake Trasimeno and Val di chiana on one side and with a view of the clock tower of the municipality of Cortona on the other, is located above the sleeping area and, in addition to the space it gives added value to the apartment."
+    ],
+    "servizi": [
+     "Free Wi–Fi in every apartment",
+     "Air conditioner also in the bedrooms",
+     "Heating during winter",
+     "Towels and bed linen",
+     "Washing machine and dryer",
+     "Minibar and boiler",
+     "Massages on request",
+     "Safe in room",
+     "Satellite TV",
+     "Hair dryer",
+     "Garage on request",
+     "Shower box"
+    ]
+   }
+  },
+  "servizi": {
+   "titolo": "Services on request",
+   "voci": [
+    {
+     "nome": "Personal Chef",
+     "testo": "To better enjoy your holiday in Cortona, on request, Cortona Charme can offer a private chef to cook a dinner or a lunch, using typical Tuscan products and dishes. The private chefs are discreet qualified professionals who will put all of their culinary skills at your disposal to satisfy your every taste and desire."
+    },
+    {
+     "nome": "Breakfast",
+     "testo": "On request, Cortona Charme can provide a breakfast service at a participating bar in Cortona or in your suite, allowing you to savour the authentic flavours of a Tuscan breakfast, with coffee and croissants, plus everything that you find to your taste or which whets your appetite."
+    },
+    {
+     "nome": "Beauty Services in Apartment",
+     "testo": "Cortona Charme can arrange to provide beauty services direct to your apartment: on request we can offer massage services, hairdressers and much more. If you need to prepare for an important event or a gallant evening, you can do so direct from your luxury apartment, without moving a step."
+    }
+   ]
+  },
+  "regole": {
+   "titolo": "Regulations and Prices",
+   "generali": [
+    "Guests should arrive after 16:00 on arrival day, and in the case of unexpected delays, must contact the owners:",
+    "Giulia +39 320 7771889",
+    "Guests must leave by 10:00 on departure day.",
+    "The modules for the communication of guests' personal details (required by law in Italy) shall be completed and communicated on arrival of guests.",
+    "It is not permitted to allow other people to stay overnight, other than those registered, without the permission of the owner.",
+    "The property is not sufficiently equipped to receive disabled guests.",
+    "The breakage deposit, payable on arrival, will be returned at time of departure after checking the apartment.",
+    "At time of arrival guests should show the booking agreement voucher between themselves and the owner."
+   ],
+   "comprendeT": "The price includes:",
+   "comprende": [
+    "Electricity, water, gas",
+    "Wi-fi internet connection",
+    "Bed linen and towels",
+    "Weekly linen change"
+   ],
+   "noT": "The price does not include:",
+   "no": [
+    "Heating",
+    "Air conditioning",
+    "Tourist tax: EUR 2.50 per person per day for the first 4 days",
+    "Final cleaning"
+   ],
+   "pagamentoT": "Methods of payment",
+   "pagamento": [
+    "To confirm a reservation, a deposit of 30% of the total rental cost must be paid by bank transfer to the following account, as guarantee of booking:",
+    "Cortona Charme B&B of Magini Giulia",
+    "Banca Mediolanum",
+    "IBAN IT14N0306234210000001574881",
+    "BIC: MEDBITMM",
+    "The balance must be paid on arrival.",
+    "The reservation will be considered valid only from the moment the balance is received.",
+    "Breakage deposit € 250.00 payable on arrival."
+   ],
+   "annulloT": "Cancellation Policy",
+   "annullo": [
+    "In case of cancellation of booking:",
+    "Non-refundable reservations with date change. However, each reservation includes one single date change at least 3 days prior to check-in. The price of the stay must be equal to or higher than the original. Booking conditions and accommodation type remain unchanged."
+   ]
+  },
+  "arrivo": {
+   "titolo": "How to get there",
+   "intro": "Palazzo Vagnucci is located in the centre of Cortona. The building is located in Via Nazionale, the street where you can find the best restaurants, bars, shops and wine bars of Cortona.",
+   "auto": {
+    "nome": "By car:",
+    "testi": [
+     "For those arriving by car, either from the North or South, you need to exit from the A1 motorway at Valdichiana. Soon after exiting the motorway, take the E45 road towards Perugia (Siena-Perugia), and then take the second exit for Cortona (Cortona San Lorenzo). From here you just need to follow the signs to get to the SS71 road in Camucia, and then continue up to Cortona.",
+     "For those arriving from Perugia, the exit we would recommend is that of Castiglione del Lago, and then continue on the SS71 road to Terontola, staying on this road until you reach the crossroads for Cortona."
+    ]
+   },
+   "treno": {
+    "nome": "By Train:",
+    "testi": [
+     "Railway line Florence / Rome, Terontola or Camucia-Cortona.",
+     "Railway line Terontola-Perugia-Assisi-Terni, Terontola station.",
+     "After arriving at the station it is easy to reach Cortona by taxi or bus. For timetables and train fares, visit the state railways website: www.ferroviedellostato.it"
+    ]
+   },
+   "aereo": {
+    "nome": "By Air:",
+    "testi": [
+     "Florence International Airport (Peretola) at about 120km: www.aeroporto.firenze.it",
+     "Perugia International Airport (Sant'Egidio) at about 60km www.airport.umbria.it",
+     "Pisa International Airport at about 220km: www.pisa-airport.com",
+     "Rome International Airport (Fiumicino) at about 230km: www.Adr.it"
+    ]
+   },
+   "gps": {
+    "nome": "GPS Coordinates:",
+    "testi": [
+     "Piazza Garibaldi: 43.274064, 11.987968",
+     "Spirito Santo car park: 43.273361, 11.986356"
+    ]
+   }
+  },
+  "eventi": {
+   "titolo": "Cortona and its events",
+   "intro": [
+    "Cortona is a historical and cultural centre with few rivals in Tuscany. A hilltop town, it dominates the Valdichiana and is at the centre of an area of great touristic and cultural value: you can reach cities such as Arezzo, Florence, Siena, Montepulciano in a short time, but also Perugia and Assisi.",
+    "With such great possibilities Cortona could only grow, and in fact during the year numerous cultural events, some even of international importance, are held: here we will list some of them."
+   ],
+   "voci": [
+    {
+     "nome": "Cortonantiquaria",
+     "testo": "large antiques fair which is held in the charming Palazzo Vagnotti (from the last week of August to the first of September), which to date has reached its 52nd edition. It is the oldest antique fair, an event of great value for the Italian antiques market; and one of the most prestigious in Italy."
+    },
+    {
+     "nome": "MAEC",
+     "testo": "Museum of the Etruscan Academy and of the City of Cortona"
+    },
+    {
+     "nome": "Teatro Signorelli",
+     "testo": "Located in the heart of Cortona, designed by Carlo Grotteschi in 1854, and office to major cultural events and performances for over a century and a half."
+    },
+    {
+     "nome": "Cortona Mix Festival",
+     "testo": "a cultural event that points to the fusion of the arts. Opened in 2012, the Festival takes place in the Summer, between late July and early August, in the squares, theatre and in other scenarios offered by Cortona."
+    },
+    {
+     "nome": "Cortona on the Move",
+     "testo": "International Festival of photography on the move, held in Cortona since 2011. The event is organized from July to September."
+    }
+   ]
+  },
+  "dintorni": {
+   "titolo": "The Wonders of the Territory",
+   "intro": [
+    "Cortona, with its artistic heritage and its breathtaking panorama, is located close to important cities such as Florence, Arezzo, Siena, Perugia, Montepulciano, Pienza, Montalcino and Assisi.",
+    "As it was for the Etruscans, Cortona today finds itself in a strategic position that allows you to reach important artistic centres within a short distance."
+   ],
+   "luoghi": [
+    {
+     "nome": "Florence",
+     "km": 120,
+     "testi": [
+      "Considered the birthplace of the Renaissance and universally recognized as one of the cradles of art and architecture, and renowned as one of the most beautiful cities in the world, thanks to its numerous monuments and museums, including the Duomo, Santa Croce, the Uffizi Gallery, Ponte Vecchio, Piazza della Signoria and Palazzo Pitti."
+     ]
+    },
+    {
+     "nome": "Arezzo",
+     "km": 30,
+     "testi": [
+      "Arezzo is located in the south-east of Tuscany and is at the centre of four beautiful valleys: the Tiber, Casentino, Valdarno and Valdichiana. The artistic itinerary of the city has elements of great value: the Romanesque Church of San. Maria della Pieve (XII-XIII Century), Piazza Grande. The Crucifix of Cimabue (XIII Century) in the church of San Domenico; the sky of frescoes depicting the Legend of the Cross by Piero della Francesca (XV Century) in the Basilica of San Francesco."
+     ]
+    },
+    {
+     "nome": "Montepulciano",
+     "km": 35,
+     "testi": [
+      "Montepulciano is known mainly for its imposing Renaissance buildings, for the the elegant beauty of its churches and for the \"Nobile di Montepulciano DOCG\" wine. The city centre is developed along a road that climbs the hill to reach the central square, Piazza Grande, located at its top."
+     ]
+    },
+    {
+     "nome": "Pienza",
+     "km": 45,
+     "testi": [
+      "Pienza, a small town of Siena, and a rare example of a Renaissance town brought to completion. It is probably the most renowned centre and major artistic importance of the Val d'Orcia. The historical centre was declared a World Heritage Site by UNESCO in 1996. A great part of the important artistic-historical heritage of Pienza is concentrated in the picturesque square dedicated to Pope Pius II. His projects, entrusted to Bernardo Rossellino, were only partially completed, but today remain one of the most significant urban design rationale of the Italian Renaissance.",
+      "Pienza is also known for its pecorino cheese, the only cheese seasoned, as by tradition, in oak barrels for at least 90 days."
+     ]
+    },
+    {
+     "nome": "Montalcino",
+     "km": 65,
+     "testi": [
+      "Montalcino, of ancient Etruscan origin and, surrounded by woods and vineyards, offers its famous local products such as wine and honey. Montalcino is located at the centre of one of the most important crops of grapes. The territory, in fact, is celebrated for the presence of Sangiovese vineyards, from which we get the famous Brunello di Montalcino wine, and which are also used for the production of two other DOC wines: the red of Montalcino and Sant'Antimo."
+     ]
+    },
+    {
+     "nome": "Siena",
+     "km": 70,
+     "testi": [
+      "The city is universally known for its landscape, considerable historical and artistic heritage, its substantial stylistic unity of medieval furniture, as well as for the famous Palio. The Palio of Siena is a competition between the districts of Siena in the form of a horse race of medieval origin. The “carriera”, as the race is traditionally called, is normally held twice a year: July 2nd the palio is run in honour of the Madonna di Provenzano, and August 16th in honour of the Madonna Assunta. For these merits, UNESCO awarded the historical centre as a World Heritage Site in 1995.",
+      "The Monte dei Paschi di Siena bank, founded in 1472, and therefore the oldest and longest working bank in business has its office in the city."
+     ]
+    },
+    {
+     "nome": "Castiglione del Lago – Lake Trasimeno",
+     "km": 18,
+     "testi": [
+      "Castiglione del Lago is on a headland on the western shores of Lake Trasimeno. Castiglione del Lago sits on a hill, which in ancient times was the fourth island of Lake Trasimeno (the three existing islands are Maggiore, Minore and Polvese) before lowering water levels and the consequent creation of an alluvial type plain."
+     ]
+    },
+    {
+     "nome": "Perugia",
+     "km": 50,
+     "testi": [
+      "City of art, rich in history and monuments, founded by the Etruscans, and cultural centre of the region of Umbria, tourist destination and university location.",
+      "Perugia is a typical example of a medieval city with many monuments, such as the Etruscan walls, Piazza IV Novembre which is found in the centre of the city, and the Fontana Maggiore dating back to the XIII century and built by John and Nicola Pisano.",
+      "Umbria Jazz is the most important festival of Jazz in Italy, and one of the most important in the world. The festival has been held in Perugia since July 1973.",
+      "Eurochocolate is the European chocolate festival which has taken place in the city of Perugia since October 1973."
+     ]
+    },
+    {
+     "nome": "Assisi",
+     "km": 70,
+     "testi": [
+      "Is known for being the city where St. Francis, patron saint of Italy was born, lived and died, and also St. Chiara. Assisi sits on the western slopes of Mount Subasio, where it dominates a fertile plain, at the centre of which stands the imposing Basilica di Santa Maria degli Angeli.",
+      "Assisi is the city of Peace and ecumenical meeting place of world religions.",
+      "Assisi, intact and with its medieval aspect coloured by the white and pink of its typical stone, lives and gives life to all of the intensity of Franciscan spirituality and the great saints who have blessed his land."
+     ]
+    }
+   ]
+  }
+ }
+}
