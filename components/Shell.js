@@ -10,6 +10,7 @@ import Header from './Header';
 import { Footer } from './Prenota';
 import Overlay from './Overlay';
 import Cookie from './Cookie';
+import Musica from './Musica';
 import { CONTATTI } from '@/lib/ui';
 import { href, paginaDa } from '@/lib/rotte';
 
@@ -160,6 +161,7 @@ export default function Shell({ lang, t, x, children }) {
       <main className={pagina === 'home' ? undefined : 'interna'}>{children}</main>
       <Footer />
       <Overlay />
+      <Musica />
       {consenso !== undefined && <Cookie />}
       <a className="wa" href={CONTATTI.wa} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
         <svg viewBox="0 0 32 32" aria-hidden="true">

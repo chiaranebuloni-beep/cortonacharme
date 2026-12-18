@@ -81,3 +81,6 @@ I 6 spezzoni in `public/video` vengono dalla prima: tagliato il 12% in alto.
 ## 18/12/2026
 - Pagina Cortona eliminata (menu e indirizzo); il componente `components/Cortona.js` e i testi restano nel codice ma non sono usati. Galleria tolta dal menu (pagina ancora raggiungibile)
 - IBAN tolto dal Regolamento; pubblicato su GitHub `chiaranebuloni-beep/cortonacharme` e Vercel `cortonacharme.vercel.app` (deploy con `npx vercel deploy --prod --yes`)
+
+## Musica (18/12/2026, solo locale)
+- `components/Musica.js` + `public/audio/musica.m4a` (loop di 58 s, melodia semplice generata da me: va sostituita con un brano scelto/licenziato). Parte da sola se il browser lo permette, altrimenti al primo clic/tocco/tasto (lo scorrimento non basta); pulsante in basso a sinistra per spegnere; scelta in localStorage `cc-musica`. Non ancora pubblicata
