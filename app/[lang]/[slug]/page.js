@@ -5,7 +5,6 @@ import { Palazzo } from '@/components/Palazzo';
 import Appartamenti from '@/components/Appartamenti';
 import { Servizi } from '@/components/Soggiorno';
 import { Regole, Galleria } from '@/components/Galleria';
-import Cortona from '@/components/Cortona';
 import Prenota from '@/components/Prenota';
 
 export const dynamicParams = false;
@@ -35,8 +34,6 @@ export default async function Pagina({ params }) {
       return (<Appartamenti />);
     case 'soggiorno':
       return (<><Servizi /><Regole /></>);
-    case 'cortona':
-      return (<Cortona />);
     case 'galleria':
       return (<Galleria completa />);
     case 'prenota':

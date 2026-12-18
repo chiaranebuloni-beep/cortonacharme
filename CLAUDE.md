@@ -12,7 +12,6 @@ La versione A e il selettore sono stati tolti. Il sito è diviso in pagine, in i
 | Il Palazzo | `/it/il-palazzo` | `/en/the-building` |
 | Appartamenti | `/it/appartamenti` | `/en/apartments` |
 | Il soggiorno | `/it/il-soggiorno` | `/en/your-stay` |
-| Cortona | `/it/cortona` | `/en/cortona` |
 | Galleria | `/it/galleria` | `/en/gallery` |
 | Prenota | `/it/prenota` | `/en/book` |
 
@@ -78,3 +77,7 @@ I 6 spezzoni in `public/video` vengono dalla prima: tagliato il 12% in alto.
 - Avviso cookie (`Cookie.js`): solo tecnici; WuBook e tour Google si caricano solo dopo consenso (`conConsenso` nel contesto, scelta in localStorage `cc-cookie`, «Preferenze cookie» nel piede). Il testo va fatto verificare per la privacy policy
 - Testo giustificato solo sopra i 600 px; su telefono allineato a sinistra
 - Da fare: togliere l'IBAN dal Regolamento (deciso di proporlo, non ancora fatto)
+
+## 18/12/2026
+- Pagina Cortona eliminata (menu e indirizzo); il componente `components/Cortona.js` e i testi restano nel codice ma non sono usati. Galleria tolta dal menu (pagina ancora raggiungibile)
+- IBAN tolto dal Regolamento; pubblicato su GitHub `chiaranebuloni-beep/cortonacharme` e Vercel `cortonacharme.vercel.app` (deploy con `npx vercel deploy --prod --yes`)
